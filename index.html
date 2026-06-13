@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SmartCity</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link
+rel="stylesheet"
+href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+/>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>🏙️ SmartCity</h1>
+
+</header>
+
+<div class="container">
+
+<div class="formulario">
+
+<h2>Nova Ocorrência</h2>
+
+<select id="category">
+
+    <option value="">
+        Selecione uma categoria
+    </option>
+
+    <option value="Buraco">
+        🕳️ Buraco
+    </option>
+
+    <option value="Iluminação Pública">
+        💡 Iluminação Pública
+    </option>
+
+    <option value="Lixo Acumulado">
+        🗑️ Lixo Acumulado
+    </option>
+
+    <option value="Vazamento de Esgoto">
+        🚧 Vazamento de Esgoto
+    </option>
+
+    <option value="Semáforo Danificado">
+        🚦 Semáforo Danificado
+    </option>
+
+    <option value="Calçada Danificada">
+        🚶 Calçada Danificada
+    </option>
+
+    <option value="Árvore Caída">
+        🌳 Árvore Caída
+    </option>
+
+    <option value="Enchente">
+        🌧️ Enchente
+    </option>
+
+</select>
+
+<input id="description" placeholder="Descrição">
+
+<input id="latitude" placeholder="Latitude">
+
+<input id="longitude" placeholder="Longitude">
+
+<button onclick="salvarProblema()">
+Cadastrar
+</button>
+
+</div>
+
+<div id="map"></div>
+
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<script src="app.js"></script>
+
+</body>
+</html>

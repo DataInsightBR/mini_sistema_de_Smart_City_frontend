@@ -1,0 +1,45 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial;
+    background:#f5f5f5;
+}
+
+header{
+    background:#2563eb;
+    color:white;
+    padding:15px;
+}
+
+.container{
+    display:flex;
+    height:calc(100vh - 60px);
+}
+
+.formulario{
+    width:350px;
+    background:white;
+    padding:20px;
+}
+
+.formulario input{
+    width:100%;
+    padding:10px;
+    margin-bottom:10px;
+}
+
+.formulario button{
+    width:100%;
+    padding:10px;
+    background:#16a34a;
+    color:white;
+    border:none;
+}
+
+#map{
+    flex:1;
+}
